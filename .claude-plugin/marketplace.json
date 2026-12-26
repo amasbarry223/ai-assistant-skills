@@ -1,0 +1,8 @@
+{
+  "name": "ai-assistant-skills",
+  "owner": { "name": "amasbarry223" },
+  "plugins": [
+    { "name": "ai-assistant-architect", "source": "./plugins/ai-assistant-architect",
+      "description": "Concevoir et intégrer un assistant IA dans une application web ou mobile." }
+  ]
+}
